@@ -1,8 +1,8 @@
 # FishTank
 
-Unreleased review work: [optional desktop corner launcher](docs/CORNER-LAUNCHER.md).
+Corner launcher: [optional desktop corner launcher](docs/CORNER-LAUNCHER.md).
 
-FishTank **0.19.0** is a Windows security companion with a desktop app, CLI, optional local browser dashboard and a separate self-hosted verification server kit. This preview adds explicitly confirmed dependency-advisory queries for selected NuGet/CycloneDX snapshots and retains recorded camera/microphone access intervals to Permissions review, alongside the existing safety/readiness review and optional shared quiet hours. Windows records can be stale or incomplete; an open interval is not proof that a sensor is currently active. No audio/video is captured and permissions are never changed by the review.
+FishTank **0.20.0** is a Windows security companion with a desktop app, CLI, optional local browser dashboard and a separate self-hosted verification server kit. This preview adds an optional desktop corner launcher under Settings. Its restore action retains existing app-lock checks and tray behavior. It retains explicitly confirmed dependency-advisory queries for selected NuGet/CycloneDX snapshots and retains recorded camera/microphone access intervals to Permissions review, alongside the existing safety/readiness review and optional shared quiet hours. Windows records can be stale or incomplete; an open interval is not proof that a sensor is currently active. No audio/video is captured and permissions are never changed by the review.
 
 ## Download and trust
 

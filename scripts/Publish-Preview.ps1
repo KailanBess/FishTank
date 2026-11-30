@@ -103,7 +103,7 @@ try{
   if($LASTEXITCODE -ne 0){throw 'Failed preview draft could not be recreated.'}
  }
  $notes=@"
-Unsigned FishTank development preview $($metadata.Version).
+Unsigned FishTank development preview $($metadata.Version). Adds the optional small desktop corner launcher under Settings, using the app icon and existing authenticated restore path. Existing app locking, tray exit confirmations and protection settings remain authoritative.
 
 Tested source commit: $Commit
 Checks and provenance: https://github.com/$Repository/actions/runs/$RunId

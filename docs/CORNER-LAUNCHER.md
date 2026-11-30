@@ -1,4 +1,4 @@
-# Corner launcher (unreleased)
+# Corner launcher (0.20.0 preview)
 
 Open **Settings → Corner launcher** to enable a small FishTank icon above the taskbar. It is off by default. Clicking it follows FishTank's existing restore path, including its app-lock/authentication checks. It does not grant access to a locked app or change Windows protection. It remains available while minimized or parked in the tray; normal FishTank exit also disposes the launcher.
 
