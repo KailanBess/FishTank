@@ -103,6 +103,7 @@ public sealed partial class Desktop : Form
 
 	public Desktop()
 	{
+        InitializeCornerLauncher();
         AquariumWorkspace.Register(this, () => appLock != null && !appLock.IsLocked && (!AppAccess.Enabled || AppAccess.SessionUnlocked));
 		appearance = AppearanceStore.Load();
 		recoveryNotice = AppearanceStore.Notice;
@@ -308,7 +309,7 @@ public sealed partial class Desktop : Form
 
 	private void HideForLiveMonitoring()
 	{
-		if (Application.OpenForms.Cast<Form>().Any(form => form != this && form.Visible)) { SetStatus("Close the current dialog before hiding FishTank to the tray. Authorized main-window work can continue in the background."); return; }
+		if (Application.OpenForms.Cast<Form>().Any(form => form != this && form.Visible && !AquariumDesktop.CornerLauncher.IsLauncher(form))) { SetStatus("Close the current dialog before hiding FishTank to the tray. Authorized main-window work can continue in the background."); return; }
 		EnsureTray(); appLock.ParkInTray(); Hide();
 	}
 
@@ -326,7 +327,7 @@ public sealed partial class Desktop : Form
 	private void RequestTrayExit()
 	{
 		if (IsDisposed) return;
-		if (Application.OpenForms.Cast<Form>().Any(form => form != this && form.Visible)) { SetStatus("Close the current dialog before exiting FishTank."); return; }
+		if (Application.OpenForms.Cast<Form>().Any(form => form != this && form.Visible && !AquariumDesktop.CornerLauncher.IsLauncher(form))) { SetStatus("Close the current dialog before exiting FishTank."); return; }
 		if (!busy && liveDetection.Enabled && !Confirm("Exit FishTank and stop its live alert listener? Microsoft's existing protection remains independent. Events while FishTank is off may be missing from its history.")) return;
 		exitRequested = true; Close();
 	}
