@@ -63,3 +63,7 @@ CI checks Windows security, resilience, UI, shared logic, browser sessions and s
 ## Dependency advisory review
 
 Open All tools → Dependency advisory review. Importing a selected snapshot is local; only an explicitly confirmed OSV query sends reviewed package names/ecosystems/versions. Raw files, paths and credentials are not transmitted. Results retain partial/unavailable/unknown states; no matches is not a safety verdict. No software is changed, and reports use new-file JSON export only. See [formats, disclosure and limits](docs/DEPENDENCY-ADVISORIES.md).
+
+## License
+
+KailanBess-owned source code is available under the [MIT License](LICENSE). See [licensing scope](LICENSING.md) for ownership limits and third-party components, dependencies and assets that retain their own terms.
